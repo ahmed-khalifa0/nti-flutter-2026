@@ -1,0 +1,12 @@
+1) Why is the member ID final and not const?
+
+const means the value must be known before the program runs (at compile time). The member ID is not known in advance. It is created while the program is running, and it is different for every member. So we use final: we set the value once, when the member is created, and then it can never change.
+
+A simple way to remember it:
+
+const = known before running (like the monthly fee, 450).
+final = set once while running (like the member ID).
+
+2) What kind of error do you get if you change a final value, and when does it appear?
+
+You get a compile-time error. It appears before the program runs, and your editor shows a red line right away. The message looks like this:

@@ -1,0 +1,13 @@
+Line  Bug	                                                Error Type	                                      Fix
+3	Missing semicolon after the prices list declaration.	Syntax Error	                   Add a semicolon ; at the end of the line.
+7	The loop starts at 1,
+    so it skips the first element in the list.	            Logical Error	                   Change i = 1 to i = 0.
+13	A String value is assigned to 
+    an integer variable declared using var.	              Compile-time Error	               Use dynamic instead of var, or keep the value as an integer.
+18	Accessing prices[3] causes an index out
+    of range error because the list has only three elements.	Runtime Error	               Use a valid index, such as prices[2].
+21	Accessing coupon.length directly is not allowed
+    because coupon is nullable.	                          Compile-time Error (Null Safety)	   Use coupon?.length or coupon?.length ?? 0.
+27	The ` operator makes the condition true even 
+    when the average is outside the intended range.         Logical Error                       Replace||with&&` to check that the average is greater than 30 and less than 40.
+ 

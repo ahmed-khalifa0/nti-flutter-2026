@@ -1,0 +1,5 @@
+A List allows duplicates, so if a student scans twice,
+they will be counted twice, causing the attendance count to be incorrect.
+
+A Set automatically removes duplicates. So, once we converted the scans into a Set,
+each student was counted only once, allowing us to get the actual attendance count without using any loops.

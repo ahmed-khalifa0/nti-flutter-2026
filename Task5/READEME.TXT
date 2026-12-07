@@ -1,0 +1,9 @@
+What is the problem with using global variables?
+
+If the bank has 1000 customers, we would need 1000 separate balance variables and transaction histories,
+which makes the code difficult to manage.
+
+Also, any function can directly modify the global balance without using `deposit()` or `withdraw()`.
+
+This makes the code less organized and increases the possibility of errors.
+That's why we will need **Classes and Objects** to organize each customer's data and operations separately.
