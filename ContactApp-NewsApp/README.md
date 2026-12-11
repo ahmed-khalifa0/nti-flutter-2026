@@ -1,17 +1,5 @@
-# section2
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Contact App: create a List<ContactModel> with 5 real contacts and show them in the ListView (use itemCount).
+Contact App: add a Divider between the rows using ListView.separated.
+News App: make the grid show 3 columns on wide screens and 2 on phones (hint: MediaQuery.of(context).size.width).
+News App: show the category image on the DetailsScreen, not only the title.
+Login: after a valid login, navigate to the News grid with Navigator.pushReplacement.
